@@ -3,7 +3,7 @@
 Мои решения задач с LeetCode на **Java** и учебные реализации алгоритмов. Репозиторий для практики: разбираю темы по порядку и записываю идею каждого решения.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-46%20решено-FFA116?logo=leetcode&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-49%20решено-FFA116?logo=leetcode&logoColor=white)
 
 ---
 
